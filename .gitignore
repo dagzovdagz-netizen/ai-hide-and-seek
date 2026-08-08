@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# entraînement par renforcement (Python)
+venv/
+__pycache__/
+checkpoints/
+checkpoints_*/
+tensorboard_logs/
+tensorboard_logs_*/
+*.zip
+
+# artifacts du template godot-rl (inutiles)
+Unity/
+Unreal Engine/
+*.log
+Godot/
+Unity_Setup.png
+Unity_Setup.png.import
+UnrealEngine_Setup.png
+UnrealEngine_Setup.png.import
